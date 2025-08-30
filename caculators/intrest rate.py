@@ -1,0 +1,5 @@
+current_bank_value = float(input("What is the current sum of money in your account?"))
+rate = float(input("What is your current intrest rate per year?"))
+time = float(input("How many years do you want to wait?"))
+final_bank_value = current_bank_value * pow((1 + rate / 100), time)
+print(f"Your bank acount will have {final_bank_value:.2f} after {time} years")
